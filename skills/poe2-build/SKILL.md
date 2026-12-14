@@ -101,11 +101,12 @@ runlua.py stats.lua build.xml var.xml [--items ... --item ...]
 ### How much does a build cost
 
 ```
-python -I <skill>/scripts/price_build.py <poe.ninja profile URL> [--all] [--json out.json]
+python -I <skill>/scripts/price_build.py <poe.ninja profile URL> [--all] [--only "Weapon 1"] [--json out.json]
 ```
 
 Prices every equipped item and jewel on the public trade API (no login) and converts with poe.ninja's currency rates.
-It takes a few minutes because it respects the trade API rate limit - run it in the background and tell the user. Read
+It takes 5-15 minutes because the trade site allows only ~20 searches per 10 minutes - run it in the background and
+tell the user. `--only` prices one slot (or every slot starting with that text) in a minute or two. Read
 `references/price.md` before presenting the result: it is an estimate, and the `weak` rows need the search link checked.
 
 ## Reading the numbers

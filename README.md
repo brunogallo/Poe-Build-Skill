@@ -19,7 +19,7 @@ engine on your character and answers with numbers instead of guesses.
 | "should I take Acceleration or Beastial Skin?" | Prices both in points, damage and survivability. |
 | "add Execute III" / "what if my gem were level 18?" | Builds a variant of your build and compares. |
 | "compare me with the others on this poe.ninja builds page" | Downloads the ladder, compares stats, supports, gem levels, items and tree, and measures the gap in PoB. |
-| `/poe-build:price <poe.ninja link>` | Prices every equipped item and jewel on the live trade market and totals the build in divine/exalted. |
+| `/poe-build:price <poe.ninja link>` | Prices every equipped item and jewel on the live trade market and totals the build in divine/exalted (takes 5-15 minutes). |
 
 Example answer:
 
@@ -101,15 +101,19 @@ Without one, paste the items as text (Ctrl+C on an item in game) or describe the
 ### Price check output
 
 ```
-slot           rarity  item                                   low      typical found conf  matched
-Weapon 1       RARE    Pain Volley, Obliterator Bow         5.0 ex    0.20 div    10 weak  4 of 7 mods
-Weapon 2       UNIQUE  Adonia's Ego, Siphoning Wand       0.20 div    1.00 div    11 ok    unique
-Amulet         UNIQUE  Yoke of Suffering, Bloodstone Amulet 10.00 div 12.50 div  10 ok    unique
+slot           rarity  item                                        low      typical found conf  matched
+Weapon 1       RARE    Pain Volley, Obliterator Bow             6.0 ex     0.12 div     6 weak  3 of 6 mods (7 on item, 2 key)
+Weapon 2       UNIQUE  Adonia's Ego, Siphoning Wand           0.58 div     1.00 div     9 ok    unique
+Body Armour    RARE    Havoc Suit, Runeforged Hardleather Coat 1.00 div    1.00 div     5 ok    4 of 5 mods (5 on item)
+Amulet         UNIQUE  Yoke of Suffering, Bloodstone Amulet   2.00 div    14.00 div     8 ok    unique
 ...
-TOTAL                  (14 of 14 items priced)            12.20 div   16.00 div
+TOTAL                  (14 of 14 items priced)                4.67 div    17.64 div
+
+- Weapon 1: no listing has all its key mods; the price is a floor - the item is probably worth more.
 ```
 
-Plus a trade search link for every item, so you can check the estimate yourself.
+Plus a trade search link for every item, so you can check the estimate yourself. `--only "Weapon 1"` prices a single
+slot in a minute or two.
 
 ## How it works
 
@@ -148,14 +152,16 @@ The agent instructions are in [`skills/poe2-build/SKILL.md`](skills/poe2-build/S
 - Path of Building doesn't understand every new mod yet. The scripts flag every item line that isn't in the
   calculation, and patch the ones known to matter (e.g. bows' *Surpassing chance to fire an additional Projectile*).
 - Results are only as current as your poe.ninja profile and your Path of Building clone. Update both after changes and patches.
-- The price check is an estimate: rares are matched by their mods with every mod weighted the same, uniques ignore rolls,
-  and gems/runes aren't counted. Rows marked `weak` deserve a look at the search link.
+- The price check is an estimate: rares are matched on their key mods (skill levels, extra projectiles, movement speed)
+  plus most of their other mods, uniques ignore rolls, and gems/runes aren't counted. A rare so good that nothing like it
+  is listed can only be priced as a floor. Rows marked `weak` deserve a look at the search link.
 - Claude never buys, whispers sellers or acts on the trade site for you.
 
 ## Fair use
 
-The scripts use only public endpoints, with no login or cookies, and respect the trade API's rate-limit headers
-(a full price check deliberately takes a few minutes). Please don't modify them to hammer poe.ninja or pathofexile.com.
+The scripts use only public endpoints, with no login or cookies, identify themselves with this repository's URL, and
+stay inside the trade API's rate limits, including the unpublished ~20 searches per 10 minutes (a full price check
+deliberately takes 5-15 minutes, and searches you make on the trade website at the same time count too). Please don't modify them to hammer poe.ninja or pathofexile.com.
 
 ## Credits
 
@@ -190,7 +196,7 @@ Ou copie `skills/poe2-build` para `~/.claude/skills/`.
 Claude instala o Path of Building sozinho (`setup.py`). Perfil do poe.ninja público.
 
 **Preço da build:** `/poe-build:price <link do poe.ninja>`. Busca cada item no trade, converte com as cotações do
-poe.ninja e soma em divine/exalted. Demora alguns minutos por causa do limite de pedidos do trade. É uma estimativa: as
-linhas `weak` merecem conferência no link de busca.
+poe.ninja e soma em divine/exalted. Demora 5-15 minutos por causa do limite de pedidos do trade (`--only "Weapon 1"`
+precifica um slot só). É uma estimativa: as linhas `weak` merecem conferência no link de busca.
 
 O Claude responde no seu idioma. Ele nunca compra nem fala com vendedor por você.
