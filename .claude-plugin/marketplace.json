@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "poe-build",
+  "description": "Path of Exile 2 build calculator and price checker for Claude.",
+  "owner": {
+    "name": "Bruno Gallo"
+  },
+  "plugins": [
+    {
+      "name": "poe-build",
+      "source": "./",
+      "description": "Runs the real Path of Building headless to compare items, review the passive tree, test gems, compare with poe.ninja characters, and price a build on the trade market."
+    }
+  ]
+}

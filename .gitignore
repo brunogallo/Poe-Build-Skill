@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+builds/
+*.xml
+!skills/**/*.xml
+.DS_Store

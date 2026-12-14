@@ -1,0 +1,14 @@
+{
+  "name": "poe-build",
+  "displayName": "Poe Build Skill",
+  "version": "1.0.0",
+  "description": "Path of Exile 2 build calculator for Claude: runs the real Path of Building headless to compare items, review the passive tree, test gems, compare with poe.ninja characters, and price a whole build on the trade market.",
+  "author": {
+    "name": "Bruno Gallo",
+    "url": "https://github.com/brunogallo"
+  },
+  "homepage": "https://github.com/brunogallo/Poe-Build-Skill",
+  "repository": "https://github.com/brunogallo/Poe-Build-Skill",
+  "license": "MIT",
+  "keywords": ["path-of-exile", "poe2", "path-of-building", "poe-ninja", "build", "skills"]
+}
