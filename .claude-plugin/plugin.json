@@ -1,8 +1,8 @@
 {
   "name": "poe-build",
   "displayName": "Poe Build Skill",
-  "version": "1.0.0",
-  "description": "Path of Exile 2 build calculator for Claude: runs the real Path of Building headless to compare items, review the passive tree, test gems, compare with poe.ninja characters, and price a whole build on the trade market.",
+  "version": "1.1.0",
+  "description": "Path of Exile 2 build calculator for Claude: runs the real Path of Building headless to compare items, review the passive tree, test gems, compare with poe.ninja characters, and price a whole build on the trade market. Finds Abyss and Breach tablets within a total budget.",
   "author": {
     "name": "Bruno Gallo",
     "url": "https://github.com/brunogallo"

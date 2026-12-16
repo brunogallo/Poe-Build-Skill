@@ -33,6 +33,23 @@ You can't equip it yet: it needs 163 Dex, you have 143.
 | Pain Volley       | 230k         | 3.5    | 803k        | 1.94      |
 ```
 
+## Abyss and Breach farming
+
+Ask for three tablets within one total budget, e.g. *"Find a Breach setup for 30 chaos in Conquerors of Wraeclast."*
+The [abyss skill](skills/abyss/SKILL.md) compares distinct offers for ten maps and rechecks the chosen listings.
+It reports the price per map excluding Waystones. Prices depend on the sampled offers and exchange rates.
+
+The plugin includes both skills. For manual installation, copy [skills/abyss](skills/abyss) or extract
+[abyss.zip](abyss.zip). For text-only assistants, paste [the portable instructions](abyss-portatil.md)
+and supply listings if the assistant cannot access Trade. The guide and script output are in Portuguese.
+
+Live searches only require Python 3.9+ and internet access. Run from the repository root and specify your league.
+
+```sh
+python -I -X utf8 skills/abyss/scripts/abyss.py 5 div --league "Conquerors of Wraeclast"
+python -I -X utf8 skills/abyss/scripts/abyss.py 30 chaos --farm breach --league "Conquerors of Wraeclast"
+```
+
 ## Install
 
 ### As a Claude Code plugin (recommended)
@@ -200,3 +217,44 @@ poe.ninja e soma em divine/exalted. Demora 5-15 minutos por causa do limite de p
 precifica um slot só). É uma estimativa: as linhas `weak` merecem conferência no link de busca.
 
 O Claude responde no seu idioma. Ele nunca compra nem fala com vendedor por você.
+
+## Abyss e Breach
+
+A skill [abyss](skills/abyss/SKILL.md) procura **três tablets para dez mapas** no PoE Trade. Informe o farm, a liga e o orçamento total. Ela compara ofertas de compra imediata, converte moedas com o poe.ninja e mostra o total, o saldo, o custo por mapa e os links das buscas. Waystones e outros consumíveis ficam fora do cálculo.
+
+### Exemplos de pedidos
+
+- “Use $abyss para montar Abyss com até 1 Divine no total.”
+- “Tenho 30 Chaos para Breach. Quero farmar amuletos. Mostre os tablets e como configurar a Genesis Tree.”
+- “Use $abyss para procurar os três tablets das imagens com 5 Divines, sem reduzir os valores.”
+
+### Como usar em outras IAs
+
+[Baixe o pacote completo](abyss.zip) e extraia a pasta `abyss`. Para usar em um chat que aceita apenas texto, copie [as instruções e o guia em um único arquivo](abyss-portatil.md) e acrescente seu pedido no final.
+
+Copie a pasta inteira [`abyss`](skills/abyss) para a pasta de skills do assistente ou anexe seu conteúdo à conversa. Se a IA não reconhecer skills, envie o [SKILL.md](skills/abyss/SKILL.md) e o [guia dos dois farms](skills/abyss/references/farms.md) como instruções. Peça para seguir o roteiro manual ou envie o resultado do comando abaixo. Acesso a preços ao vivo depende de internet e acesso ao Trade. A IA pode comparar anúncios que você fornecer quando não tiver essas ferramentas.
+
+### Como rodar sem IA
+
+Use Python 3.9 ou superior com a biblioteca padrão. Na raiz do projeto, rode um dos exemplos. Em sistemas com o comando `python3`, use-o no lugar de `python`.
+
+```sh
+python -I -X utf8 skills/abyss/scripts/abyss.py 1,5 div
+python -I -X utf8 skills/abyss/scripts/abyss.py 30 chaos --farm breach
+python -I -X utf8 skills/abyss/scripts/abyss.py 100 ex --farm hiveblood
+python -I -X utf8 skills/abyss/scripts/abyss.py 5 div --strict
+```
+
+| Opção | Uso |
+|---|---|
+| `--farm abyss` | Dois Abyss e um Irradiated, com prioridade para os sufixos do guia. Padrão. |
+| `--farm triple` | Três Abyss, quando preferir substituir o Irradiated. |
+| `--farm breach` | Três Breach com quantidade de Wombgifts. |
+| `--farm hiveblood` | Três Breach com quantidade de Hiveblood. |
+| `--strict` | Em Abyss, exige os valores das três imagens. Em Breach, exige pelo menos 50% do recurso escolhido e dois bônus por tablet. |
+| `--fast` | Usa só as buscas econômicas para reduzir a espera. |
+| `--league "Conquerors of Wraeclast"` | Substitua o nome da liga padrão para pesquisar outra. |
+| `--save ofertas.json` | Grava uma amostra local com preços, filtros e cotações. |
+| `--input ofertas.json` | Testa outro orçamento na amostra salva, sem rede. Mantém o farm da consulta original. |
+
+As cotações e o estoque mudam. A ferramenta compara uma amostra, respeita limites de consulta e não compra itens. Se a API responder com HTTP 429, espere o tempo indicado. Para escolher os bônus e preparar o mapa, consulte o [guia de Abyss e Breach](skills/abyss/references/farms.md) baseado nos vídeos do ChibaTTV.
