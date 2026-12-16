@@ -9,7 +9,7 @@
     {
       "name": "poe-build",
       "source": "./",
-      "description": "Runs the real Path of Building headless to compare items, review the passive tree, test gems, compare with poe.ninja characters, and price a build on the trade market."
+      "description": "Runs the real Path of Building headless to compare items, review the passive tree, test gems, compare with poe.ninja characters, and price a build on the trade market. Finds Abyss and Breach tablets within a total budget."
     }
   ]
 }

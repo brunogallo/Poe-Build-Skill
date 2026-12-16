@@ -1,0 +1,4 @@
+interface:
+  display_name: "Abyss e Breach"
+  short_description: "Monte três tablets para Abyss ou Breach no seu orçamento"
+  default_prompt: "Use $abyss para montar três tablets de Breach por até 30 Chaos."
