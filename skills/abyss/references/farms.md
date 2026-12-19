@@ -2,7 +2,21 @@
 
 Os dois guias são do ChibaTTV. O de [Abyss](https://www.youtube.com/watch?v=6BTtoZmvBtg) foi gravado para 0.5.5 e o de [Breach](https://www.youtube.com/watch?v=vLVeM6wB8nE) para 1.0. Use os princípios de seleção dos dois vídeos com os [modificadores disponíveis](https://poe2db.tw/us/Tablet) na liga do pedido. Revise passivas e condições de acesso quando mudar a versão. Os preços e ganhos mostrados nos vídeos são exemplos históricos.
 
-## Abyss
+## Abyss 1.0 — escolha dos tablets
+
+| Objetivo | Tablets e filtro obrigatório | Mestre e mapa |
+|---|---|---|
+| Omens nas Depths, baixo investimento | 3 Abyss Tablets. Exija chance aumentada de Abyssal Depths em cada um. | Doryani. Qualquer bioma, com preferência por Deserto, Floresta e depois Prado (Grass). |
+| Omens e Fracturing Orbs, médio investimento | 3 Abyss Tablets. Exija os dois atributos em cada peça: aumento do número de monstros raros e aumento da raridade dos monstros. Chances de Depths são um bônus. | Jado em área Cleansed para habilitar o drop de Fracturing Orbs. |
+| Diamond Jewel de exilados, alto investimento | 1 Unforeseen Abyss e 3 tablets de tipos diferentes entre si e do único. Filtre cada peça complementar por +1 Rogue Exile. | Hilda pelo efeito por tipo. Habilite o quarto tablet em cidades e pegue os nós de Rogue Exile. Prefira Vaal City, depois Faridun e Ezomyte. |
+
+Nos três perfis, Redviles recomenda T15 com oito modificadores e pelo menos 30% de Monster Rarity. No Atlas de Abyss, priorize Ulaman, chance de Omens e eficácia por poço. Limpe os monstros das Depths e abra todos os Abyssal Coffers. Nos perfis baixo e médio, desempate com modificadores abissais, chance de quatro Abysses, Abyss adicional, raros extras no Abyss, exilado ou modificador de mapa. No alto, procure também eficácia, raridade, raros e tamanho dos grupos.
+
+Em 19/12/2026, Redviles condicionou a recomendação do perfil alto ao Grand Mirror de Delirium, progredindo de 10% a 200% em três mapas. A amostra de 30 mapas com espelho registrou 7 div de loot e 2,3 div de custo por mapa (4,7 div líquidos). O perfil médio registrou 3 div de loot e 0,5 div de custo (2,5 líquidos). Reavalie com os preços da liga antes de comprar quatro peças.
+
+[Planilha de Redviles, aba PoE2 1.0](https://docs.google.com/spreadsheets/d/e/2PACX-1vSyu1v9Q_YJn6Jg0fpsD0iH1oqu2RjxHT5GEZK4hC_ERnvCLO4eAIAz3Eq6Cai63AuEokPwwxpK3QLj/pubhtml?gid=490903713) · [Redviles, comparação dos três orçamentos a partir de 2:00](https://www.youtube.com/watch?v=WFi_nNA63wE&t=120s) · [Sheepishly, tablets para Ulaman a partir de 7:09](https://www.youtube.com/watch?v=N6JVFDjMFWQ&t=429s). Sheepishly apresenta Ulaman como sua escolha para Omens e descreve o resultado como um teste ainda em otimização.
+
+## Abyss histórico — ChibaTTV 0.5.5
 
 ### Para começar
 
