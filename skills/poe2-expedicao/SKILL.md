@@ -28,4 +28,3 @@ As duas buscas foram montadas para esta skill com base no guia escrito da estrat
 - [Execução e runas, 9min49s](https://www.youtube.com/watch?v=dhq32DLp5wM&t=589s)
 - [Árvore do autor, selecione Expedition](https://mobalytics.gg/poe-2/atlas-trees/fubgun-atlas-tree-strats)
 - [Descrição escrita da estratégia da versão 1.0](https://exilesbase.com/blog/poe2-expedition-farm-1-0)
-
